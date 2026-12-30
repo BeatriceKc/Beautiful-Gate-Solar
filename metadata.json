@@ -1,0 +1,6 @@
+{
+  "name": "Beautiful Gate Solar",
+  "description": "Reliable solar, inverter, battery storage, and wind power installations for homes, offices, and businesses in Ikorodu, Lagos State, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
